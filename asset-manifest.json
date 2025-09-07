@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/movie.com/static/css/main.7ec5ff47.css",
+    "main.js": "/movie.com/static/js/main.418aebc3.js",
+    "static/js/453.419a5d54.chunk.js": "/movie.com/static/js/453.419a5d54.chunk.js",
+    "static/media/logo.svg": "/movie.com/static/media/logo.f814612c5809a81871cc9ad1a871f4eb.svg",
+    "index.html": "/movie.com/index.html",
+    "main.7ec5ff47.css.map": "/movie.com/static/css/main.7ec5ff47.css.map",
+    "main.418aebc3.js.map": "/movie.com/static/js/main.418aebc3.js.map",
+    "453.419a5d54.chunk.js.map": "/movie.com/static/js/453.419a5d54.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7ec5ff47.css",
+    "static/js/main.418aebc3.js"
+  ]
+}
